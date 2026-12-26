@@ -8,9 +8,7 @@
 <meta name="theme-color" content="#17265c">
 <link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap">
+<link rel="preload" href="../../assets/font/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <script src="../../assets/lang.js"></script>
 </head>
@@ -46,7 +44,8 @@
 <li><strong>Kime, hangi amaçla:</strong> Google ve bağlı şirketleri; reklamları seçmek, göstermek, ölçmek ve Google'ın kendi açıkladığı amaçlar için. Google, bu veriyi reklam gösteren başka şirketlerle de paylaşabildiğini belirtir. Oyunda Google dışında bir reklam ağının yazılımı yoktur.</li>
 <li><strong>Saklama:</strong> Süreleri Google belirler: <a href="https://policies.google.com/technologies/retention?hl=tr">Google verileri nasıl saklar</a>. Geliştirici bu veriyi saklamaz.</li>
 </ul>
-<p>Takip izni vermezsen Google'a reklam kimliğin gönderilmez, ama yukarıdaki diğer veriler toplanmaya devam eder. Reklamların bu durumda hiçbir şekilde kişiselleştirilmediği garanti edilmez.</p>
+<p>Takip izni vermezsen Google'a reklam kimliğin gönderilmez, ama yukarıdaki diğer veriler toplanmaya devam eder. Oyun ayrıca Google'dan reklamları kişiselleştirmemesini ister ve Google'ın yayıncı birinci taraf kimliğini kapatır. Bu isteği uygulayan Google'dır; geliştirici Google'ın sistemlerini denetleyemez. İznini sonradan değiştirirsen oyun yeni durumuna uyar.</p>
+<p>Reklam yazılımı başlamadan önce oyun bunları kısaca anlatan ve bu metne bağlantı veren bir ekran gösterir.</p>
 <p>Oyuna reklam yazılımını yerleştiren ve verinin Google'a gitmesini sağlayan kişi olarak bu aşamadan geliştirici sorumludur. Google, veriyi aldıktan sonra kendi amaçları için ayrı bir veri sorumlusu olarak işler.</p>
 
 <h3>2.2. Reklam onayı (Google User Messaging Platform)</h3>
@@ -76,7 +75,7 @@
 <li><strong>Amaç:</strong> İlerlemenin yedeklenmesi ve cihazların arasında eşitlenmesi.</li>
 <li><strong>Hukuki sebep:</strong> Sözleşmenin ifası (Kanun m. 5/2-c).</li>
 <li><strong>Kime, hangi amaçla:</strong> Apple; kaydı iCloud hesabında saklamak ve cihazların arasında taşımak için.</li>
-<li><strong>Saklama:</strong> Oyunu silmek iCloud kopyasını kendiliğinden silmez; kopya Apple hesabında kalır.</li>
+<li><strong>Saklama:</strong> Oyunu silmek iCloud kopyasını kendiliğinden silmez; kopya Apple hesabında kalır. Oyundaki <strong>Ayarlar > Oyun verilerimi sil</strong> ile ilerlemeni cihazından ve iCloud'dan silebilirsin; iCloud'da yalnızca silme yapıldığını belirten ve yeniden oynadıkça dolan bir kayıt kalır.</li>
 </ul>
 
 <h3>2.5. Uygulama içi satın almalar</h3>
@@ -86,7 +85,7 @@
 <li><strong>Amaç:</strong> Satın aldığın ürünü teslim etmek, geri yüklemek ve iade edilen ürünü kaldırmak.</li>
 <li><strong>Hukuki sebep:</strong> Sözleşmenin ifası (Kanun m. 5/2-c).</li>
 <li><strong>Kime, hangi amaçla:</strong> Apple; ödemeyi almak ve satın alma kaydını tutmak için.</li>
-<li><strong>Saklama:</strong> Cihazdaki kayıt oyunu silene kadar kalır. Apple kendi satın alma kayıtlarını en az 10 yıl sakladığını belirtir: <a href="https://www.apple.com/legal/privacy/data/tr/app-store/">App Store ve Gizlilik</a>.</li>
+<li><strong>Saklama:</strong> Cihazdaki kayıt, oyunu ya da oyun verilerini silene kadar kalır. Apple kendi satın alma kayıtlarını en az 10 yıl sakladığını belirtir: <a href="https://www.apple.com/legal/privacy/data/tr/app-store/">App Store ve Gizlilik</a>.</li>
 </ul>
 
 <h3>2.6. Destek e-postaları ve başvurular</h3>
@@ -102,19 +101,19 @@
 <ul>
 <li><strong>Veriler:</strong> IP adresin ve tarayıcının sayfayı açarken gönderdiği teknik bilgiler. Dil düğmesine basarsan seçtiğin dil yalnızca tarayıcında saklanır.</li>
 <li><strong>Toplama yöntemi:</strong> Tamamen otomatik; sayfayı açtığında. Sitede çerez, analiz aracı ve reklam yoktur.</li>
-<li><strong>Amaç ve hukuki sebep:</strong> Sayfaların ve yazı tipinin gösterilmesi ve sitenin güvenliği için meşru menfaat (Kanun m. 5/2-f).</li>
-<li><strong>Kime, hangi amaçla:</strong> GitHub, siteyi barındırmak ve kendi güvenlik kayıtlarını tutmak için; Google, yazı tipini (Google Fonts) göndermek için.</li>
-<li><strong>Saklama:</strong> Bu kayıtları GitHub ve Google kendi politikalarına göre tutar: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub gizlilik beyanı</a>, <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>. Geliştirici bu kayıtlara erişmez.</li>
+<li><strong>Amaç ve hukuki sebep:</strong> Sayfaların gösterilmesi ve sitenin güvenliği için meşru menfaat (Kanun m. 5/2-f).</li>
+<li><strong>Kime, hangi amaçla:</strong> GitHub, siteyi barındırmak ve kendi güvenlik kayıtlarını tutmak için.</li>
+<li><strong>Saklama:</strong> Bu kayıtları GitHub kendi politikasına göre tutar: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub gizlilik beyanı</a>. Geliştirici bu kayıtlara erişmez.</li>
 </ul>
 
 <h3>2.8. Yalnızca cihazında kalanlar</h3>
-<p>Ses, titreşim ve dil ayarların, son skorların, zorluk düzeyin ve izlediğin reklam sayısı yalnızca cihazında tutulur ve oyunu silince silinir. Oyun, zorluğu son skorlarına göre cihazında kendisi ayarlar; bunun oyun dışında bir sonucu yoktur.</p>
+<p>Ses, titreşim ve dil ayarların, son skorların, zorluk düzeyin izlediğin reklam sayısı ve reklam açıklamasını gördüğün bilgisi yalnızca cihazında tutulur ve oyunu silince silinir. Oyun, zorluğu son skorlarına göre cihazında kendisi ayarlar; bunun oyun dışında bir sonucu yoktur.</p>
 
 <h2>3. Açık rızan ve geri alman</h2>
-<p>Takip iznini Apple'ın izin ekranında verirsin ya da reddedersin. İzin vermemen oyunu oynamanı, ödüllü reklamları ya da satın almaları etkilemez. Rızanı istediğin zaman geri alabilirsin:</p>
+<p>Oyunun açıklama ekranı rıza istemez. Takip iznini Apple'ın izin ekranında verirsin ya da reddedersin. İzin vermemen oyunu oynamanı, ödüllü reklamları ya da satın almaları etkilemez. Rızanı istediğin zaman geri alabilirsin:</p>
 <ul>
 <li>iPhone'da <strong>Ayarlar > Gizlilik ve Güvenlik > Takip</strong> bölümünden Kaptan Gaak! iznini kapatarak,</li>
-<li>onay formunun gösterildiği bölgelerde ayrıca oyunda <strong>Ayarlar > Gizlilik Seçenekleri</strong>'nden.</li>
+<li>oyunda <strong>Ayarlar > Gizlilik Seçenekleri</strong>'ne dokunarak. Onay formunun gerektiği bölgelerde form, diğer yerlerde oyunun iPhone ayarları açılır.</li>
 </ul>
 <p>Rızanı geri alman, o zamana kadar yapılan işlemeyi hukuka aykırı hâle getirmez.</p>
 
@@ -142,12 +141,12 @@
 <p>haklarına sahipsin.</p>
 
 <h2>6. Nasıl başvurursun?</h2>
-<p>Başvurunu <a href="mailto:hamzagulescigames@gmail.com">hamzagulescigames@gmail.com</a> adresine gönder. Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'in 5. maddesine göre başvuru yazılı olarak, kayıtlı elektronik posta (KEP), güvenli elektronik imza ya da mobil imzayla veya veri sorumlusuna daha önce bildirdiğin ve onun sisteminde kayıtlı olan e-posta adresinden yapılabilir.</p>
+<p>Başvurunu <a href="mailto:hamzagulescigames@gmail.com">hamzagulescigames@gmail.com</a> adresine gönder. Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'in 5. maddesinde sayılan yollardan şunları kullanabilirsin:</p>
 <ul>
 <li>Daha önce yazıştığımız e-posta adresinden doğrudan başvurabilirsin.</li>
 <li>İlk kez yazıyorsan güvenli elektronik imzalı ya da mobil imzalı başvurunu bu adrese gönderebilirsin.</li>
 <li>İmzasız bir e-posta gönderirsen de yanıtlanır; kimliğini doğrulamak için ek bilgi istenebilir.</li>
-<li>Yazılı başvuru için bir posta adresi ve KEP adresi bu sayfada henüz yayımlanmamıştır.</li>
+<li>İmzalı dilekçeyle posta yoluyla başvurmak istersen posta adresini e-postayla isteyebilirsin.</li>
 </ul>
 <p>Tebliğ, başvuruda şunların bulunmasını ister: adın ve soyadın, yazılı başvuruda imzan, T.C. kimlik numaran (yabancıysan uyruğun ve pasaport ya da varsa kimlik numaran), tebligata esas adresin, varsa e-posta adresin ve telefonun ile talebinin konusu.</p>
 <p>Başvurun, niteliğine göre en kısa sürede ve en geç <strong>30 gün</strong> içinde ücretsiz sonuçlandırılır. İşlem ayrıca bir maliyet gerektirirse Kişisel Verileri Koruma Kurulu'nun tarifesindeki ücret istenebilir.</p>
@@ -179,7 +178,8 @@
 <li><strong>Who receives it and why:</strong> Google and its affiliates, to choose, show and measure ads and for the purposes Google itself describes. Google states that it may also share this data with other companies that display ads. The game contains no ad network software other than Google's.</li>
 <li><strong>Retention:</strong> set by Google: <a href="https://policies.google.com/technologies/retention?hl=en">How Google retains data</a>. The developer does not store this data.</li>
 </ul>
-<p>If you don't allow tracking, your advertising identifier is not sent to Google, but the other data above is still collected. It is not guaranteed that ads are then free of all personalisation.</p>
+<p>If you don't allow tracking, your advertising identifier is not sent to Google, but the other data above is still collected. The game also tells Google not to personalise ads and turns off Google's publisher first-party ID. It is Google that carries this out; the developer cannot inspect Google's systems. If you change your permission later, the game follows your new choice.</p>
+<p>Before the ad software starts, the game shows a screen that briefly explains this and links to this notice.</p>
 <p>The developer is responsible for the stage of putting the ad software in the game and causing the data to go to Google. Once Google has the data, it processes it for its own purposes as a separate data controller.</p>
 
 <h3>2.2. Ad consent (Google User Messaging Platform)</h3>
@@ -209,7 +209,7 @@
 <li><strong>Purpose:</strong> backing up your progress and keeping it in sync between your devices.</li>
 <li><strong>Legal ground:</strong> performance of a contract (Law Art. 5/2-c).</li>
 <li><strong>Who receives it and why:</strong> Apple, to store the record in your iCloud account and carry it between your devices.</li>
-<li><strong>Retention:</strong> deleting the game does not by itself delete the iCloud copy; it stays in your Apple Account.</li>
+<li><strong>Retention:</strong> deleting the game does not by itself delete the iCloud copy; it stays in your Apple Account. With <strong>Settings > Delete my game data</strong> in the game you can delete your progress from your device and from iCloud; only a record noting the deletion, which fills again as you play, remains in iCloud.</li>
 </ul>
 
 <h3>2.5. In-app purchases</h3>
@@ -219,7 +219,7 @@
 <li><strong>Purpose:</strong> delivering and restoring what you bought and removing a refunded product.</li>
 <li><strong>Legal ground:</strong> performance of a contract (Law Art. 5/2-c).</li>
 <li><strong>Who receives it and why:</strong> Apple, to take the payment and keep the purchase record.</li>
-<li><strong>Retention:</strong> the record on the device stays until you delete the game. Apple states that it keeps its own purchase records for at least 10 years: <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store & Privacy</a>.</li>
+<li><strong>Retention:</strong> the record on the device stays until you delete the game or your game data. Apple states that it keeps its own purchase records for at least 10 years: <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store & Privacy</a>.</li>
 </ul>
 
 <h3>2.6. Support e-mails and applications</h3>
@@ -235,19 +235,19 @@
 <ul>
 <li><strong>Data:</strong> your IP address and the technical details your browser sends when it opens a page. If you press the language button, the language you choose is stored only in your browser.</li>
 <li><strong>How it is collected:</strong> fully automatically, when you open a page. The site has no cookies, analytics tools or ads.</li>
-<li><strong>Purpose and legal ground:</strong> legitimate interest, to show the pages and the font and to keep the site secure (Law Art. 5/2-f).</li>
-<li><strong>Who receives it and why:</strong> GitHub, to host the site and keep its own security logs; Google, to deliver the font (Google Fonts).</li>
-<li><strong>Retention:</strong> GitHub and Google keep these logs under their own policies: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>, <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>. The developer does not access these logs.</li>
+<li><strong>Purpose and legal ground:</strong> legitimate interest, to show the pages and to keep the site secure (Law Art. 5/2-f).</li>
+<li><strong>Who receives it and why:</strong> GitHub, to host the site and keep its own security logs.</li>
+<li><strong>Retention:</strong> GitHub keeps these logs under its own policy: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. The developer does not access these logs.</li>
 </ul>
 
 <h3>2.8. Data that stays only on your device</h3>
-<p>Your sound, haptics and language settings, recent scores, difficulty level and the number of ads you have watched are kept only on your device and are deleted when you delete the game. The game adjusts its difficulty on your device from your recent scores; this has no effect outside the game.</p>
+<p>Your sound, haptics and language settings, recent scores, difficulty level, the number of ads you have watched and the fact that you have seen the ad explanation are kept only on your device and are deleted when you delete the game. The game adjusts its difficulty on your device from your recent scores; this has no effect outside the game.</p>
 
 <h2>3. Your explicit consent and withdrawing it</h2>
-<p>You allow or refuse tracking in Apple's permission prompt. Refusing does not affect playing the game, rewarded ads or purchases. You can withdraw your consent at any time:</p>
+<p>The game's explanation screen does not ask for consent. You allow or refuse tracking in Apple's permission prompt. Refusing does not affect playing the game, rewarded ads or purchases. You can withdraw your consent at any time:</p>
 <ul>
 <li>on your iPhone, by turning off Kaptan Gaak! under <strong>Settings > Privacy & Security > Tracking</strong>,</li>
-<li>in regions where the consent form is shown, also in the game under <strong>Settings > Privacy Options</strong>.</li>
+<li>in the game, by tapping <strong>Settings > Privacy Options</strong>. This opens the consent form in regions where it is needed, and the game's iPhone settings elsewhere.</li>
 </ul>
 <p>Withdrawing consent does not make the processing done until then unlawful.</p>
 
@@ -274,12 +274,12 @@
 </ul>
 
 <h2>6. How to apply</h2>
-<p>Send your application to <a href="mailto:hamzagulescigames@gmail.com">hamzagulescigames@gmail.com</a>. Under Article 5 of the Communiqué on the Procedures and Principles of Application to the Data Controller, an application can be made in writing, by registered electronic mail (KEP), with a secure electronic signature or mobile signature, or from an e-mail address you previously gave to the controller and that is recorded in its system.</p>
+<p>Send your application to <a href="mailto:hamzagulescigames@gmail.com">hamzagulescigames@gmail.com</a>. Of the ways listed in Article 5 of the Communiqué on the Procedures and Principles of Application to the Data Controller, you can use these:</p>
 <ul>
 <li>You can apply directly from an e-mail address we have corresponded with before.</li>
 <li>If you are writing for the first time, you can send an application signed with a secure electronic signature or mobile signature to this address.</li>
 <li>An unsigned e-mail is answered too; you may be asked for more information to verify your identity.</li>
-<li>A postal address for written applications and a KEP address have not yet been published on this page.</li>
+<li>If you would like to apply by post with a signed letter, you can ask for the postal address by e-mail.</li>
 </ul>
 <p>The Communiqué asks for the following in an application: your name and surname, your signature if it is in writing, your Turkish identity number (for foreigners, nationality and passport number or identity number if any), your address for notifications, your e-mail address and phone number if any, and the subject of your request.</p>
 <p>Your application is answered free of charge as soon as its nature allows and within <strong>30 days</strong> at the latest. If the process requires an extra cost, the fee in the tariff of the Personal Data Protection Board may be charged.</p>

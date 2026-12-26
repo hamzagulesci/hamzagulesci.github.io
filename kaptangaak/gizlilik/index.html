@@ -8,9 +8,7 @@
 <meta name="theme-color" content="#17265c">
 <link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;display=swap">
+<link rel="preload" href="../../assets/font/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/site.css">
 <script src="../../assets/lang.js"></script>
 </head>
@@ -48,12 +46,12 @@
 <p>Geliştirici bu verileri almaz ve saklamaz; AdMob'da reklam gösterim ve gelir raporlarını görür. Oyunda Google dışında bir reklam ağının yazılımı ve ayrı bir analiz aracı yoktur. Apple'ın SKAdNetwork özelliği, bir reklamın uygulama yüklemesine yol açıp açmadığını reklam ağlarına Apple üzerinden bildirebilir.</p>
 
 <h3>Apple'ın takip izni</h3>
-<p>Oyun, reklam kimliğini kullanmadan önce Apple'ın izin ekranıyla sana sorar. İzin vermezsen reklam kimliğin Google'a gönderilmez, ama tablodaki diğer veriler toplanmaya devam eder ve reklam görürsün. Reklamların bu durumda hiçbir şekilde kişiselleştirilmediği garanti edilmez. Oyun her iki durumda da aynı şekilde oynanır.</p>
-<p>Kararını iPhone'da <strong>Ayarlar > Gizlilik ve Güvenlik > Takip</strong> bölümünden değiştirebilirsin.</p>
+<p>Reklam yazılımı başlamadan önce oyun, reklamları Google'ın sağladığını ve hangi verilerin gittiğini anlatan kısa bir ekran gösterir. Takip iznini Apple'ın kendi izin ekranı sorar. İzin vermezsen reklam kimliğin Google'a gönderilmez, ama tablodaki diğer veriler toplanmaya devam eder ve reklam görürsün. Oyun ayrıca Google'dan reklamları kişiselleştirmemesini ister ve Google'ın yayıncı birinci taraf kimliğini kapatır. Bu isteği uygulayan Google'dır; geliştirici Google'ın sistemlerini denetleyemez. Oyun her iki durumda da aynı şekilde oynanır.</p>
+<p>Kararını iPhone'da <strong>Ayarlar > Gizlilik ve Güvenlik > Takip</strong> bölümünden değiştirebilirsin; oyun yeni durumuna uyar.</p>
 
 <h3>Onay formu (Google UMP)</h3>
-<p>Oyun her açılışta Google'a, bulunduğun yerde reklam onayı gerekip gerekmediğini sorar. Bu sırada Google yaklaşık konum, performans ve etkileşim verisi alır. Onay gereken yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) Google'ın onay formu açılır; formda verinin paylaşılabileceği şirketler de yer alır. Reklamlar bu adım tamamlanmadan istenmez.</p>
-<p>Tercihin cihazında saklanır. Formun gösterildiği bölgelerde kararını istediğin zaman oyunda <strong>Ayarlar > Gizlilik Seçenekleri</strong>'nden değiştirebilirsin.</p>
+<p>Oyun her açılışta Google'a, bulunduğun yerde reklam onayı gerekip gerekmediğini sorar. Bu sırada Google yaklaşık konum, performans ve etkileşim verisi alır. Onay gereken yerlerde (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre) Google'ın onay formu açılır; formda verinin paylaşılabileceği şirketler de yer alır. Reklamlar bu adım, açıklama ekranı ve Apple'ın izin ekranı tamamlanmadan istenmez.</p>
+<p>Tercihin cihazında saklanır. Kararını istediğin zaman oyunda <strong>Ayarlar > Gizlilik Seçenekleri</strong>'nden değiştirebilirsin: formun gerektiği bölgelerde form, diğer yerlerde oyunun iPhone ayarları açılır.</p>
 
 <h2>Game Center</h2>
 <p>Game Center'a giriş yaptıysan tur skorların, en iyi skorun ve kazandığın başarımlar Apple'a gönderilir. Takma adın, avatarın ve skorun liderlik tablosunda diğer oyunculara görünür. Oyun, takma adını ya da oyuncu kimliğini okuyup saklamaz. Game Center'ı iPhone'da <strong>Ayarlar > Game Center</strong>'dan kapatabilirsin; oyun onsuz da oynanır. Ayrıntılar: <a href="https://www.apple.com/legal/privacy/data/tr/game-center/">Game Center ve Gizlilik</a>.</p>
@@ -68,15 +66,15 @@
 <p>Bize yazarsan e-posta adresin, yazdıysan adın, mesajın ve eklerin yanıt vermek için kullanılır. Geliştirici Gmail kullandığı için e-postalar Google'da saklanır.</p>
 
 <h2>Bu web sitesi</h2>
-<p>Sitede çerez, analiz aracı ve reklam yoktur. Dil düğmesine basarsan seçtiğin dil yalnızca tarayıcında saklanır. Siteyi barındıran GitHub, ziyaretçilerin IP adresini güvenlik için kaydeder (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub'ın açıklaması</a>). Yazı tipi Google Fonts'tan yüklenir; bu sırada tarayıcın Google'a bağlanır ve Google IP adresini görür.</p>
+<p>Sitede çerez, analiz aracı ve reklam yoktur. Dil düğmesine basarsan seçtiğin dil yalnızca tarayıcında saklanır. Siteyi barındıran GitHub, ziyaretçilerin IP adresini güvenlik için kaydeder (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub'ın açıklaması</a>). Yazı tipi de bu siteden yüklenir.</p>
 
 <h2>Veriler kimlerle paylaşılır?</h2>
-<p>Veriler yalnızca bu politikada anlatılan hizmetlere gider: Google (reklam, onay formu, Gmail, yazı tipi), Apple (Game Center, iCloud, App Store) ve GitHub (site). Geliştirici, bu hizmetlerin verini bu politikada anlatılan ve Apple'ın App Store kurallarının istediği korumayla aynı ya da eş değer düzeyde koruyacağını teyit eder; dayanağı bu şirketlerin yayımladığı gizlilik ve veri koruma şartlarıdır. Yetkili kamu kurumlarının kanuna dayanan talepleri saklıdır.</p>
+<p>Veriler yalnızca bu politikada anlatılan hizmetlere gider: Google (reklam, onay formu, Gmail), Apple (Game Center, iCloud, App Store) ve GitHub (site). Geliştirici, bu hizmetlerin verini bu politikada anlatılan ve Apple'ın App Store kurallarının istediği korumayla aynı ya da eş değer düzeyde koruyacağını teyit eder; dayanağı bu şirketlerin yayımladığı gizlilik ve veri koruma şartlarıdır. Yetkili kamu kurumlarının kanuna dayanan talepleri saklıdır.</p>
 
 <h2>Saklama ve silme</h2>
 <ul>
-<li><strong>Cihazındaki veriler:</strong> İlerleme, ayarlar ve onay tercihin oyunu silene kadar kalır.</li>
-<li><strong>iCloud kopyası:</strong> Oyunu silmek bu kopyayı kendiliğinden silmez. Kopya Apple hesabında kalır; oyunda onu silen bir düğme şu anda yoktur.</li>
+<li><strong>Cihazındaki veriler:</strong> İlerleme, ayarlar ve onay tercihin oyunu silene kadar kalır. İlerlemeni daha önce de silebilirsin: oyunda <strong>Ayarlar > Oyun verilerimi sil</strong>. Ayarların, onay tercihin ve izlediğin reklam sayısı bununla silinmez; onlar oyunu silince gider.</li>
+<li><strong>iCloud kopyası:</strong> Oyunu silmek bu kopyayı kendiliğinden silmez. <strong>Oyun verilerimi sil</strong> düğmesi iCloud'daki ilerlemeyi de siler; geriye yalnızca silme yapıldığını belirten ve yeniden oynadıkça dolan bir kayıt kalır. Aynı iCloud hesabındaki diğer cihazların da eşitlenince silinir. Satın aldığın özel martıları "Satın Alımları Geri Yükle" ile geri alabilirsin; Destekçi rozeti geri gelmez.</li>
 <li><strong>Game Center ve satın alma kayıtları:</strong> Apple, Game Center verisini Apple hesabın durduğu sürece, satın alma kayıtlarını en az 10 yıl sakladığını belirtir. Silme talebi Apple'a yapılır.</li>
 <li><strong>Reklam verileri:</strong> Süreleri Google belirler (<a href="https://policies.google.com/technologies/retention?hl=tr">Google verileri nasıl saklar</a>). Bu verilere ilişkin talepler Google'a yapılır.</li>
 <li><strong>Destek e-postaları:</strong> Talep kapandıktan sonra en geç 12 ay içinde silinir. Veri haklarına ilişkin başvurular, yanıt verildiğinin kanıtlanması gerektiği sürece saklanır.</li>
@@ -127,12 +125,12 @@
 <p>The developer does not receive or store this data; the developer sees ad impression and revenue reports in AdMob. The game contains no ad network software other than Google's and no separate analytics tool. Apple's SKAdNetwork feature may tell ad networks, through Apple, whether an ad led to an app being installed.</p>
 
 <h3>Apple's tracking permission</h3>
-<p>Before the advertising identifier is used, the game asks you with Apple's permission prompt. If you don't allow it, your advertising identifier is not sent to Google, but the other data in the table is still collected and you still see ads. It is not guaranteed that ads are then free of all personalisation. The game plays the same either way.</p>
-<p>You can change your choice on your iPhone under <strong>Settings > Privacy & Security > Tracking</strong>.</p>
+<p>Before the ad software starts, the game shows a short screen explaining that the ads come from Google and what data is sent. Apple's own permission prompt asks for the tracking permission. If you don't allow it, your advertising identifier is not sent to Google, but the other data in the table is still collected and you still see ads. The game also tells Google not to personalise ads and turns off Google's publisher first-party ID. It is Google that carries this out; the developer cannot inspect Google's systems. The game plays the same either way.</p>
+<p>You can change your choice on your iPhone under <strong>Settings > Privacy & Security > Tracking</strong>; the game follows your new choice.</p>
 
 <h3>Consent form (Google UMP)</h3>
-<p>At every launch the game asks Google whether ad consent is needed where you are. Google receives approximate location, performance and interaction data when this happens. Where consent is needed (the European Economic Area, the United Kingdom and Switzerland), Google's consent form opens; it also lists the companies the data may be shared with. No ads are requested before this step is finished.</p>
-<p>Your choice is stored on your device. In regions where the form is shown, you can change it at any time in the game under <strong>Settings > Privacy Options</strong>.</p>
+<p>At every launch the game asks Google whether ad consent is needed where you are. Google receives approximate location, performance and interaction data when this happens. Where consent is needed (the European Economic Area, the United Kingdom and Switzerland), Google's consent form opens; it also lists the companies the data may be shared with. No ads are requested before this step, the explanation screen and Apple's permission prompt are finished.</p>
+<p>Your choice is stored on your device. You can change your choice at any time in the game under <strong>Settings > Privacy Options</strong>: this opens the form in regions where it is needed, and the game's iPhone settings elsewhere.</p>
 
 <h2>Game Center</h2>
 <p>If you are signed in to Game Center, your run scores, your best score and the achievements you earn are sent to Apple. Your nickname, avatar and score are visible to other players on the leaderboard. The game does not read and store your nickname or player identifier. You can turn Game Center off on your iPhone under <strong>Settings > Game Center</strong>; the game works without it. Details: <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center & Privacy</a>.</p>
@@ -147,15 +145,15 @@
 <p>If you write to us, your e-mail address, your name if you give it, your message and attachments are used to answer you. Because the developer uses Gmail, the e-mails are stored at Google.</p>
 
 <h2>This website</h2>
-<p>The site has no cookies, analytics tools or ads. If you press the language button, the language you choose is stored only in your browser. GitHub, which hosts the site, logs visitors' IP addresses for security (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub's explanation</a>). The font is loaded from Google Fonts; your browser connects to Google for this and Google sees your IP address.</p>
+<p>The site has no cookies, analytics tools or ads. If you press the language button, the language you choose is stored only in your browser. GitHub, which hosts the site, logs visitors' IP addresses for security (<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub's explanation</a>). The font is loaded from this site too.</p>
 
 <h2>Who is data shared with?</h2>
-<p>Data goes only to the services described in this policy: Google (ads, consent form, Gmail, font), Apple (Game Center, iCloud, App Store) and GitHub (site). The developer confirms that these services will protect your data at the same or an equal level as described in this policy and required by Apple's App Store rules; this is based on the privacy and data protection terms those companies publish. Requests by authorised public bodies based on law are reserved.</p>
+<p>Data goes only to the services described in this policy: Google (ads, consent form, Gmail), Apple (Game Center, iCloud, App Store) and GitHub (site). The developer confirms that these services will protect your data at the same or an equal level as described in this policy and required by Apple's App Store rules; this is based on the privacy and data protection terms those companies publish. Requests by authorised public bodies based on law are reserved.</p>
 
 <h2>Keeping and deleting data</h2>
 <ul>
-<li><strong>Data on your device:</strong> progress, settings and your consent choice stay until you delete the game.</li>
-<li><strong>iCloud copy:</strong> deleting the game does not by itself delete this copy. It stays in your Apple Account; the game currently has no button that deletes it.</li>
+<li><strong>Data on your device:</strong> progress, settings and your consent choice stay until you delete the game. You can delete your progress earlier: <strong>Settings > Delete my game data</strong> in the game. This does not delete your settings, your consent choice and the number of ads you have watched; those go when you delete the game.</li>
+<li><strong>iCloud copy:</strong> deleting the game does not by itself delete this copy. The <strong>Delete my game data</strong> button also deletes the progress in iCloud; only a record noting the deletion, which fills again as you play, remains. The progress on your other devices with the same iCloud account is deleted too once they sync. You can get special seagulls you bought back with "Restore Purchases"; the Supporter badge does not come back.</li>
 <li><strong>Game Center and purchase records:</strong> Apple states that it keeps Game Center data for as long as you keep your Apple Account, and purchase records for at least 10 years. Deletion requests go to Apple.</li>
 <li><strong>Ad data:</strong> retention is set by Google (<a href="https://policies.google.com/technologies/retention?hl=en">How Google retains data</a>). Requests about this data go to Google.</li>
 <li><strong>Support e-mails:</strong> deleted within 12 months after the request is closed at the latest. Applications about data rights are kept for as long as it must be possible to prove that they were answered.</li>
